@@ -1,0 +1,9 @@
+services:
+  webhallen:
+    build: .
+    image: webhallen:latest
+    container_name: webhallen
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      TZ: Europe/Stockholm
